@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.HasteNote" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Background -->
+        <item name="android:colorBackground">@color/black</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Primary (used for buttons, switches, etc.) -->
+        <item name="colorPrimary">@color/lime</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Optional secondary/accent -->
+        <item name="colorSecondary">@color/DGreen</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Text colors -->
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/DGreen</item>
+        <item name="android:textColorHint">@color/DimWhite</item>
+    </style>
+
+    <style name="Theme.HasteNote" parent="Base.Theme.HasteNote" />
+
+    <style name="Widget.CircularFAB" parent="Widget.Design.FloatingActionButton">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.CircularFAB</item>
+    </style>
+
+    <style name="ShapeAppearance.CircularFAB" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="CustomPopupMenu" parent="Widget.AppCompat.PopupMenu.Overflow">
+        <item name="android:popupBackground">@color/black</item>
+        <item name="android:colorBackground">@color/black</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>

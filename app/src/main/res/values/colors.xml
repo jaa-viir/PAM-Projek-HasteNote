@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lime">#FFE1F519</color>
+    <color name="DGreen">#FF0F4B25</color>
+    <color name="black">#FF090909</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="DimWhite">#CCFFFFFF</color>
+</resources>
